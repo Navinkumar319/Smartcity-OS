@@ -1,0 +1,53 @@
+{
+  "overview": {
+    "totalVehicles": 284520,
+    "averageSpeed": 34,
+    "congestionIndex": 68,
+    "totalIncidents": 12,
+    "signalEfficiency": 87,
+    "publicTransportUsage": 42
+  },
+  "roads": [
+    { "id": "r1", "name": "Western Express Highway", "density": 78, "speed": 28, "status": "heavy", "accidents": 2, "length": 25.4, "lanes": 6, "lastUpdated": "2 min ago" },
+    { "id": "r2", "name": "Eastern Freeway", "density": 45, "speed": 52, "status": "moderate", "accidents": 0, "length": 18.2, "lanes": 4, "lastUpdated": "1 min ago" },
+    { "id": "r3", "name": "Marine Drive", "density": 32, "speed": 65, "status": "clear", "accidents": 0, "length": 8.5, "lanes": 4, "lastUpdated": "3 min ago" },
+    { "id": "r4", "name": "Link Road", "density": 92, "speed": 12, "status": "blocked", "accidents": 3, "length": 12.3, "lanes": 2, "lastUpdated": "30 sec ago" },
+    { "id": "r5", "name": "Outer Ring Road", "density": 55, "speed": 44, "status": "moderate", "accidents": 1, "length": 31.7, "lanes": 6, "lastUpdated": "4 min ago" },
+    { "id": "r6", "name": "NH-48 Bypass", "density": 38, "speed": 72, "status": "clear", "accidents": 0, "length": 42.1, "lanes": 8, "lastUpdated": "2 min ago" },
+    { "id": "r7", "name": "City Center Boulevard", "density": 65, "speed": 22, "status": "heavy", "accidents": 1, "length": 6.8, "lanes": 4, "lastUpdated": "1 min ago" },
+    { "id": "r8", "name": "Airport Expressway", "density": 28, "speed": 88, "status": "clear", "accidents": 0, "length": 19.5, "lanes": 6, "lastUpdated": "5 min ago" }
+  ],
+  "metro": [
+    { "id": "m1", "line": "Blue Line", "status": "operational", "trains": 24, "frequency": "3 min", "passengers": 145000, "delays": 0 },
+    { "id": "m2", "line": "Red Line", "status": "operational", "trains": 18, "frequency": "4 min", "passengers": 98000, "delays": 1 },
+    { "id": "m3", "line": "Green Line", "status": "partial", "trains": 12, "frequency": "6 min", "passengers": 56000, "delays": 3 },
+    { "id": "m4", "line": "Yellow Line", "status": "operational", "trains": 20, "frequency": "3 min", "passengers": 121000, "delays": 0 }
+  ],
+  "buses": [
+    { "id": "b1", "route": "Route 101", "active": 28, "total": 32, "onTime": 92, "passengers": 18400 },
+    { "id": "b2", "route": "Route 205", "active": 15, "total": 18, "onTime": 85, "passengers": 9200 },
+    { "id": "b3", "route": "Route 330", "active": 22, "total": 25, "onTime": 88, "passengers": 14500 },
+    { "id": "b4", "route": "Route 412", "active": 10, "total": 12, "onTime": 78, "passengers": 6800 }
+  ],
+  "parking": [
+    { "id": "p1", "name": "Central Mall Parking", "total": 800, "available": 124, "occupancy": 84, "status": "busy" },
+    { "id": "p2", "name": "Station Square", "total": 500, "available": 287, "occupancy": 43, "status": "available" },
+    { "id": "p3", "name": "Business District P1", "total": 1200, "available": 48, "occupancy": 96, "status": "full" },
+    { "id": "p4", "name": "Airport Terminal", "total": 2000, "available": 756, "occupancy": 62, "status": "moderate" }
+  ],
+  "hourlyTraffic": [
+    { "hour": "00:00", "volume": 12000 },
+    { "hour": "03:00", "volume": 5000 },
+    { "hour": "06:00", "volume": 28000 },
+    { "hour": "09:00", "volume": 85000 },
+    { "hour": "12:00", "volume": 67000 },
+    { "hour": "15:00", "volume": 72000 },
+    { "hour": "18:00", "volume": 95000 },
+    { "hour": "21:00", "volume": 48000 }
+  ],
+  "accidents": [
+    { "id": "a1", "location": "Link Road Junction", "severity": "major", "vehicles": 3, "time": "09:24 AM", "status": "active" },
+    { "id": "a2", "location": "Western Express Highway KM 12", "severity": "minor", "vehicles": 2, "time": "10:45 AM", "status": "clearance" },
+    { "id": "a3", "location": "City Center Boulevard", "severity": "minor", "vehicles": 1, "time": "11:30 AM", "status": "resolved" }
+  ]
+}

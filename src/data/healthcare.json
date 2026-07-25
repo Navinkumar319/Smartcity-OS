@@ -1,0 +1,43 @@
+{
+  "overview": {
+    "totalHospitals": 48,
+    "totalBeds": 18400,
+    "availableBeds": 4820,
+    "icuBeds": { "total": 1240, "available": 287 },
+    "ambulances": { "total": 180, "active": 142 },
+    "emergencyCases": 284,
+    "doctors": 3840,
+    "nurses": 9200,
+    "satisfaction": 87
+  },
+  "hospitals": [
+    { "id": "h1", "name": "City General Hospital", "type": "Government", "beds": { "total": 2400, "available": 680 }, "emergency": true, "icu": 180, "staff": 1200, "status": "operational", "occupancy": 72 },
+    { "id": "h2", "name": "Metro Specialty Center", "type": "Private", "beds": { "total": 800, "available": 124 }, "emergency": true, "icu": 80, "staff": 420, "status": "operational", "occupancy": 84 },
+    { "id": "h3", "name": "Eastern District Hospital", "type": "Government", "beds": { "total": 1600, "available": 380 }, "emergency": true, "icu": 120, "staff": 780, "status": "operational", "occupancy": 76 },
+    { "id": "h4", "name": "Northern Health Institute", "type": "Private", "beds": { "total": 600, "available": 48 }, "emergency": false, "icu": 40, "staff": 310, "status": "near_capacity", "occupancy": 92 },
+    { "id": "h5", "name": "Coastal Medical Center", "type": "Government", "beds": { "total": 1200, "available": 290 }, "emergency": true, "icu": 96, "staff": 620, "status": "operational", "occupancy": 75 }
+  ],
+  "ambulances": [
+    { "id": "a1", "unit": "AMB-001", "status": "active", "location": "Andheri", "eta": "4 min", "case": "Cardiac" },
+    { "id": "a2", "unit": "AMB-002", "status": "returning", "location": "Bandra", "eta": "–", "case": "–" },
+    { "id": "a3", "unit": "AMB-003", "status": "active", "location": "Kurla", "eta": "7 min", "case": "Accident" },
+    { "id": "a4", "unit": "AMB-004", "status": "standby", "location": "Base Station 3", "eta": "–", "case": "–" },
+    { "id": "a5", "unit": "AMB-005", "status": "active", "location": "Thane", "eta": "12 min", "case": "Stroke" }
+  ],
+  "emergencyTrend": [
+    { "day": "Mon", "cases": 245, "resolved": 238 },
+    { "day": "Tue", "cases": 268, "resolved": 261 },
+    { "day": "Wed", "cases": 312, "resolved": 298 },
+    { "day": "Thu", "cases": 284, "resolved": 276 },
+    { "day": "Fri", "cases": 298, "resolved": 285 },
+    { "day": "Sat", "cases": 342, "resolved": 320 },
+    { "day": "Sun", "cases": 310, "resolved": 302 }
+  ],
+  "medicine": [
+    { "id": "m1", "name": "Paracetamol 500mg", "available": 45000, "threshold": 10000, "status": "adequate" },
+    { "id": "m2", "name": "Insulin Vials", "available": 2800, "threshold": 3000, "status": "low" },
+    { "id": "m3", "name": "Oxygen Cylinders", "available": 1240, "threshold": 500, "status": "adequate" },
+    { "id": "m4", "name": "IV Fluids", "available": 8400, "threshold": 2000, "status": "adequate" },
+    { "id": "m5", "name": "Antibiotics (Amoxicillin)", "available": 32000, "threshold": 8000, "status": "adequate" }
+  ]
+}

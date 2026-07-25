@@ -1,0 +1,52 @@
+{
+  "kpis": {
+    "smartScore": 78,
+    "sustainabilityIndex": 71,
+    "citizenSatisfaction": 82,
+    "digitalAdoption": 68,
+    "energyEfficiency": 74,
+    "waterConservation": 65
+  },
+  "monthly": [
+    { "month": "Jan", "budget": 3800, "spent": 3420, "incidents": 284, "satisfaction": 79 },
+    { "month": "Feb", "budget": 3600, "spent": 3280, "incidents": 256, "satisfaction": 81 },
+    { "month": "Mar", "budget": 3900, "spent": 3650, "incidents": 312, "satisfaction": 78 },
+    { "month": "Apr", "budget": 4100, "spent": 3840, "incidents": 298, "satisfaction": 80 },
+    { "month": "May", "budget": 4200, "spent": 3980, "incidents": 342, "satisfaction": 76 },
+    { "month": "Jun", "budget": 4400, "spent": 4200, "incidents": 424, "satisfaction": 74 },
+    { "month": "Jul", "budget": 4600, "spent": 4420, "incidents": 512, "satisfaction": 72 },
+    { "month": "Aug", "budget": 4800, "spent": 4580, "incidents": 548, "satisfaction": 70 },
+    { "month": "Sep", "budget": 4200, "spent": 3960, "incidents": 380, "satisfaction": 76 },
+    { "month": "Oct", "budget": 3900, "spent": 3680, "incidents": 310, "satisfaction": 80 },
+    { "month": "Nov", "budget": 3700, "spent": 3420, "incidents": 284, "satisfaction": 82 },
+    { "month": "Dec", "budget": 3800, "spent": 0, "incidents": 0, "satisfaction": 0 }
+  ],
+  "departmentPerformance": [
+    { "dept": "Transport", "score": 82, "target": 90, "trend": "up" },
+    { "dept": "Water", "score": 76, "target": 85, "trend": "stable" },
+    { "dept": "Power", "score": 88, "target": 95, "trend": "up" },
+    { "dept": "Healthcare", "score": 91, "target": 95, "trend": "up" },
+    { "dept": "Environment", "score": 68, "target": 80, "trend": "down" },
+    { "dept": "Waste", "score": 79, "target": 85, "trend": "stable" },
+    { "dept": "Emergency", "score": 94, "target": 98, "trend": "up" }
+  ],
+  "radar": [
+    { "subject": "Transport", "A": 82, "B": 90, "fullMark": 100 },
+    { "subject": "Water", "A": 76, "B": 85, "fullMark": 100 },
+    { "subject": "Power", "A": 88, "B": 95, "fullMark": 100 },
+    { "subject": "Healthcare", "A": 91, "B": 95, "fullMark": 100 },
+    { "subject": "Environment", "A": 68, "B": 80, "fullMark": 100 },
+    { "subject": "Waste", "A": 79, "B": 85, "fullMark": 100 },
+    { "subject": "Emergency", "A": 94, "B": 98, "fullMark": 100 },
+    { "subject": "Citizens", "A": 82, "B": 88, "fullMark": 100 }
+  ],
+  "budgetAllocation": [
+    { "name": "Infrastructure", "value": 32, "color": "#3b82f6" },
+    { "name": "Healthcare", "value": 18, "color": "#10b981" },
+    { "name": "Transportation", "value": 22, "color": "#8b5cf6" },
+    { "name": "Environment", "value": 10, "color": "#06b6d4" },
+    { "name": "Education", "value": 8, "color": "#f59e0b" },
+    { "name": "Emergency", "value": 6, "color": "#ef4444" },
+    { "name": "Digitization", "value": 4, "color": "#ec4899" }
+  ]
+}

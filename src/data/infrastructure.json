@@ -1,0 +1,42 @@
+{
+  "overview": {
+    "totalRoads": 8420,
+    "roadsGoodCondition": 5840,
+    "roadsFairCondition": 1980,
+    "roadsPoorCondition": 600,
+    "bridges": 248,
+    "bridgesNeedRepair": 18,
+    "parks": 384,
+    "governmentBuildings": 142,
+    "activeProjects": 28,
+    "budget": 18400000000
+  },
+  "roads": [
+    { "id": "ir1", "name": "MG Road Resurfacing", "type": "road", "status": "under_maintenance", "condition": 45, "length": 8.4, "lastInspection": "2024-11-20", "nextMaintenance": "2024-12-15", "location": "Central", "budget": 48000000, "progress": 65 },
+    { "id": "ir2", "name": "Ring Road Extension", "type": "road", "status": "good", "condition": 88, "length": 12.2, "lastInspection": "2024-11-18", "nextMaintenance": "2025-06-01", "location": "Outer Ring", "budget": 0, "progress": 100 },
+    { "id": "ir3", "name": "Industrial Zone Roads", "type": "road", "status": "fair", "condition": 62, "length": 18.5, "lastInspection": "2024-10-15", "nextMaintenance": "2025-01-01", "location": "Industrial", "budget": 0, "progress": 100 }
+  ],
+  "bridges": [
+    { "id": "br1", "name": "Bandra-Worli Sealink", "status": "good", "condition": 94, "age": 15, "lastInspection": "2024-11-01", "nextInspection": "2025-05-01", "load": 2000, "traffic": 85000 },
+    { "id": "br2", "name": "Eastern Bridge Corridor", "status": "fair", "condition": 68, "age": 28, "lastInspection": "2024-10-10", "nextInspection": "2025-01-10", "load": 1200, "traffic": 42000 },
+    { "id": "br3", "name": "Thane Creek Bridge", "status": "poor", "condition": 42, "age": 42, "lastInspection": "2024-09-20", "nextInspection": "2024-12-20", "load": 800, "traffic": 28000 }
+  ],
+  "projects": [
+    { "id": "cp1", "name": "Metro Line 4 Extension", "type": "transportation", "status": "active", "progress": 72, "budget": 48000000000, "spent": 34560000000, "startDate": "2023-03-15", "endDate": "2025-06-30", "contractor": "City Infrastructure Corp" },
+    { "id": "cp2", "name": "Smart Traffic Signal Upgrade", "type": "traffic", "status": "active", "progress": 85, "budget": 2400000000, "spent": 2040000000, "startDate": "2024-01-10", "endDate": "2024-12-31", "contractor": "TechCity Solutions" },
+    { "id": "cp3", "name": "Coastal Road Development", "type": "road", "status": "active", "progress": 38, "budget": 28000000000, "spent": 10640000000, "startDate": "2024-06-01", "endDate": "2026-06-30", "contractor": "National Builders Ltd" },
+    { "id": "cp4", "name": "Smart Parks Initiative", "type": "parks", "status": "completed", "progress": 100, "budget": 1200000000, "spent": 1148000000, "startDate": "2024-02-01", "endDate": "2024-10-31", "contractor": "GreenSpace Pvt Ltd" }
+  ],
+  "parks": [
+    { "id": "pk1", "name": "Central City Park", "size": 42, "condition": "excellent", "visitors": 8400, "facilities": ["playground", "jogging track", "lake"], "staff": 24 },
+    { "id": "pk2", "name": "Riverside Garden", "size": 28, "condition": "good", "visitors": 5200, "facilities": ["amphitheater", "garden"], "staff": 16 },
+    { "id": "pk3", "name": "Ecological Reserve", "size": 85, "condition": "good", "visitors": 2800, "facilities": ["bird watching", "nature trails"], "staff": 12 }
+  ],
+  "conditionDistribution": [
+    { "name": "Excellent", "value": 28, "color": "#10b981" },
+    { "name": "Good", "value": 42, "color": "#3b82f6" },
+    { "name": "Fair", "value": 20, "color": "#f59e0b" },
+    { "name": "Poor", "value": 7, "color": "#ef4444" },
+    { "name": "Critical", "value": 3, "color": "#dc2626" }
+  ]
+}

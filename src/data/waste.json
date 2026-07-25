@@ -1,0 +1,42 @@
+{
+  "overview": {
+    "totalBins": 48500,
+    "fullBins": 8240,
+    "collectionEfficiency": 91,
+    "trucks": { "total": 280, "active": 248 },
+    "recyclingRate": 34,
+    "dailyWaste": 4850,
+    "overflowAlerts": 42,
+    "compostingUnits": 840
+  },
+  "zones": [
+    { "id": "wz1", "name": "Zone A - Central", "bins": 8400, "full": 1240, "coverage": 94, "truck": 42, "nextCollection": "2:00 PM", "status": "normal" },
+    { "id": "wz2", "name": "Zone B - Northern", "bins": 12000, "full": 3200, "coverage": 82, "truck": 58, "nextCollection": "4:00 PM", "status": "warning" },
+    { "id": "wz3", "name": "Zone C - Eastern", "bins": 9800, "full": 1880, "coverage": 91, "truck": 48, "nextCollection": "1:30 PM", "status": "normal" },
+    { "id": "wz4", "name": "Zone D - Western", "bins": 10200, "full": 1480, "coverage": 96, "truck": 52, "nextCollection": "3:00 PM", "status": "normal" },
+    { "id": "wz5", "name": "Zone E - Industrial", "bins": 8100, "full": 440, "coverage": 98, "truck": 48, "nextCollection": "12:00 PM", "status": "good" }
+  ],
+  "trucks": [
+    { "id": "t1", "number": "WMT-001", "driver": "Ramesh Kumar", "zone": "Zone A", "status": "collecting", "collected": 4.2, "capacity": 6, "lastStop": "Central Market" },
+    { "id": "t2", "number": "WMT-002", "driver": "Suresh Patel", "zone": "Zone B", "status": "returning", "collected": 5.8, "capacity": 6, "lastStop": "Depot" },
+    { "id": "t3", "number": "WMT-003", "driver": "Ajay Singh", "zone": "Zone C", "status": "collecting", "collected": 2.1, "capacity": 8, "lastStop": "Residential Block 4" },
+    { "id": "t4", "number": "WMT-004", "driver": "Vikram Rao", "zone": "Zone D", "status": "standby", "collected": 0, "capacity": 6, "lastStop": "Base Station" }
+  ],
+  "recycling": [
+    { "type": "Plastic", "collected": 485, "target": 600, "percentage": 81 },
+    { "type": "Paper", "collected": 620, "target": 700, "percentage": 89 },
+    { "type": "Glass", "collected": 180, "target": 200, "percentage": 90 },
+    { "type": "Metal", "collected": 145, "target": 180, "percentage": 81 },
+    { "type": "Organic", "collected": 1820, "target": 2000, "percentage": 91 },
+    { "type": "E-Waste", "collected": 48, "target": 80, "percentage": 60 }
+  ],
+  "weeklyTrend": [
+    { "day": "Mon", "collected": 4420, "recycled": 1502 },
+    { "day": "Tue", "collected": 4680, "recycled": 1591 },
+    { "day": "Wed", "collected": 4350, "recycled": 1479 },
+    { "day": "Thu", "collected": 4850, "recycled": 1649 },
+    { "day": "Fri", "collected": 5200, "recycled": 1768 },
+    { "day": "Sat", "collected": 5800, "recycled": 1972 },
+    { "day": "Sun", "collected": 3900, "recycled": 1326 }
+  ]
+}

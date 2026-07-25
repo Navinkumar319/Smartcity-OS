@@ -1,0 +1,45 @@
+{
+  "overview": {
+    "fireStations": 24,
+    "policeStations": 48,
+    "activeCalls": 18,
+    "rescueTeams": 32,
+    "disasterAlerts": 2,
+    "floodRisk": "medium",
+    "responseTime": 8.4
+  },
+  "fireUnits": { "total": 96, "active": 28, "standby": 58, "maintenance": 10 },
+  "policeUnits": { "total": 420, "active": 312, "standby": 88, "maintenance": 20 },
+  "activeCalls": [
+    { "id": "ec1", "type": "Fire", "location": "Dharavi Industrial Area", "priority": "high", "units": 3, "time": "09:42 AM", "status": "responding" },
+    { "id": "ec2", "type": "Medical", "location": "Bandra Highway", "priority": "high", "units": 1, "time": "10:15 AM", "status": "active" },
+    { "id": "ec3", "type": "Police", "location": "Kurla Market", "priority": "medium", "units": 2, "time": "10:28 AM", "status": "responding" },
+    { "id": "ec4", "type": "Flood", "location": "Sion Low Area", "priority": "high", "units": 4, "time": "10:45 AM", "status": "active" },
+    { "id": "ec5", "type": "Accident", "location": "Link Road Junction", "priority": "medium", "units": 2, "time": "11:02 AM", "status": "clearance" }
+  ],
+  "disasterAlerts": [
+    { "id": "da1", "type": "Flood Warning", "area": "Low-lying Coastal Areas", "severity": "medium", "issued": "08:00 AM", "expires": "08:00 PM", "affected": 125000 },
+    { "id": "da2", "type": "High Wind Advisory", "area": "Coastal Districts", "severity": "low", "issued": "06:00 AM", "expires": "06:00 PM", "affected": 380000 }
+  ],
+  "stations": [
+    { "id": "fs1", "name": "Central Fire Station", "type": "fire", "units": 8, "personnel": 42, "status": "operational", "coverage": "Central District" },
+    { "id": "fs2", "name": "East Fire Brigade", "type": "fire", "units": 6, "personnel": 32, "status": "operational", "coverage": "Eastern Zone" },
+    { "id": "ps1", "name": "Headquarters Police", "type": "police", "units": 24, "personnel": 180, "status": "operational", "coverage": "City-wide" },
+    { "id": "ps2", "name": "North Police Station", "type": "police", "units": 12, "personnel": 84, "status": "operational", "coverage": "Northern Zone" }
+  ],
+  "floodData": [
+    { "area": "Kurla", "riskLevel": 72, "waterLevel": 1.8, "status": "watch" },
+    { "area": "Sion", "riskLevel": 85, "waterLevel": 2.4, "status": "warning" },
+    { "area": "Dadar", "riskLevel": 45, "waterLevel": 0.9, "status": "normal" },
+    { "area": "Andheri", "riskLevel": 58, "waterLevel": 1.2, "status": "advisory" }
+  ],
+  "weeklyIncidents": [
+    { "day": "Mon", "fire": 4, "police": 28, "medical": 18, "flood": 1 },
+    { "day": "Tue", "fire": 3, "police": 32, "medical": 22, "flood": 0 },
+    { "day": "Wed", "fire": 6, "police": 25, "medical": 19, "flood": 2 },
+    { "day": "Thu", "fire": 2, "police": 30, "medical": 24, "flood": 3 },
+    { "day": "Fri", "fire": 5, "police": 38, "medical": 28, "flood": 1 },
+    { "day": "Sat", "fire": 7, "police": 45, "medical": 32, "flood": 0 },
+    { "day": "Sun", "fire": 4, "police": 34, "medical": 26, "flood": 0 }
+  ]
+}

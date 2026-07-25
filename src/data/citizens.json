@@ -1,0 +1,35 @@
+{
+  "overview": {
+    "totalComplaints": 4842,
+    "pendingComplaints": 1284,
+    "resolvedComplaints": 3248,
+    "satisfactionScore": 82,
+    "onlineServices": 24,
+    "activeUsers": 284200
+  },
+  "complaints": [
+    { "id": "c1", "citizen": "Priya Desai", "type": "Water Supply", "description": "No water supply for 3 days in Block C", "status": "in_progress", "priority": "high", "submittedAt": "2024-11-23 08:30", "ward": "Ward 12" },
+    { "id": "c2", "citizen": "Rajesh Mehta", "type": "Road Damage", "description": "Large potholes on MG Road causing accidents", "status": "pending", "priority": "high", "submittedAt": "2024-11-22 14:15", "ward": "Ward 8" },
+    { "id": "c3", "citizen": "Sunita Sharma", "type": "Electricity", "description": "Frequent power cuts in residential area", "status": "resolved", "priority": "medium", "submittedAt": "2024-11-21 10:00", "resolvedAt": "2024-11-22 16:30", "ward": "Ward 15" },
+    { "id": "c4", "citizen": "Anil Kumar", "type": "Garbage", "description": "Waste bin overflowing near school", "status": "in_progress", "priority": "medium", "submittedAt": "2024-11-23 07:45", "ward": "Ward 5" },
+    { "id": "c5", "citizen": "Meena Joshi", "type": "Street Light", "description": "Street lights not working for a week", "status": "pending", "priority": "low", "submittedAt": "2024-11-22 20:00", "ward": "Ward 19" },
+    { "id": "c6", "citizen": "Vinod Patil", "type": "Noise Pollution", "description": "Construction noise during night hours", "status": "resolved", "priority": "low", "submittedAt": "2024-11-20 22:30", "resolvedAt": "2024-11-21 09:00", "ward": "Ward 7" },
+    { "id": "c7", "citizen": "Kavita Nair", "type": "Water Quality", "description": "Dirty water coming from taps", "status": "pending", "priority": "high", "submittedAt": "2024-11-23 09:15", "ward": "Ward 3" },
+    { "id": "c8", "citizen": "Santosh Yadav", "type": "Park Maintenance", "description": "Park benches broken and grass unmaintained", "status": "in_progress", "priority": "low", "submittedAt": "2024-11-22 11:00", "ward": "Ward 21" }
+  ],
+  "services": [
+    { "id": "s1", "name": "Water Bill Payment", "applications": 12480, "processed": 11890, "pending": 590, "online": true, "avgDays": 1 },
+    { "id": "s2", "name": "Electricity Bill", "applications": 28400, "processed": 27200, "pending": 1200, "online": true, "avgDays": 1 },
+    { "id": "s3", "name": "Property Tax", "applications": 8420, "processed": 7640, "pending": 780, "online": true, "avgDays": 3 },
+    { "id": "s4", "name": "Birth Certificate", "applications": 1840, "processed": 1680, "pending": 160, "online": true, "avgDays": 7 },
+    { "id": "s5", "name": "Death Certificate", "applications": 640, "processed": 590, "pending": 50, "online": true, "avgDays": 5 },
+    { "id": "s6", "name": "Building Approval", "applications": 380, "processed": 298, "pending": 82, "online": true, "avgDays": 30 },
+    { "id": "s7", "name": "Trade License", "applications": 1240, "processed": 1088, "pending": 152, "online": true, "avgDays": 14 },
+    { "id": "s8", "name": "Marriage Certificate", "applications": 920, "processed": 880, "pending": 40, "online": true, "avgDays": 10 }
+  ],
+  "bills": {
+    "water": { "totalIssued": 284000, "totalCollected": 248000, "totalAmount": 142000000, "collectedAmount": 126400000, "collectionRate": 89 },
+    "electricity": { "totalIssued": 284000, "totalCollected": 268000, "totalAmount": 568000000, "collectedAmount": 541000000, "collectionRate": 95 },
+    "property": { "totalIssued": 128000, "totalCollected": 108000, "totalAmount": 4800000000, "collectedAmount": 4150000000, "collectionRate": 86 }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "overview": {
+    "totalConsumption": 4820,
+    "totalGeneration": 5100,
+    "solarOutput": 680,
+    "windOutput": 145,
+    "gridHealth": 94,
+    "outages": 3,
+    "voltage": 230,
+    "frequency": 50,
+    "powerFactor": 0.92,
+    "peakDemand": 5200,
+    "loadDistribution": 94
+  },
+  "transformers": {
+    "total": 248,
+    "active": 241,
+    "faulty": 4,
+    "maintenance": 3
+  },
+  "streetLights": {
+    "total": 185000,
+    "active": 181200,
+    "faulty": 3800,
+    "smartEnabled": 142000
+  },
+  "zones": [
+    { "id": "z1", "name": "Downtown CBD", "consumption": 1250, "capacity": 1400, "load": 89, "status": "normal" },
+    { "id": "z2", "name": "Industrial Zone", "consumption": 1680, "capacity": 2000, "load": 84, "status": "normal" },
+    { "id": "z3", "name": "Residential North", "consumption": 820, "capacity": 900, "load": 91, "status": "warning" },
+    { "id": "z4", "name": "Airport District", "consumption": 480, "capacity": 600, "load": 80, "status": "normal" },
+    { "id": "z5", "name": "IT Corridor", "consumption": 590, "capacity": 700, "load": 84, "status": "normal" }
+  ],
+  "outages": [
+    { "id": "o1", "area": "Kurla Sub-Station", "affectedCustomers": 8400, "startTime": "11:20 AM", "estimatedRestore": "02:30 PM", "cause": "Transformer Failure", "status": "active" },
+    { "id": "o2", "area": "Vikhroli Grid", "affectedCustomers": 2100, "startTime": "09:45 AM", "estimatedRestore": "01:00 PM", "cause": "Line Fault", "status": "restore" },
+    { "id": "o3", "area": "Sion Distribution", "affectedCustomers": 600, "startTime": "07:30 AM", "estimatedRestore": "12:00 PM", "cause": "Planned Maintenance", "status": "active" }
+  ],
+  "solarFarms": [
+    { "id": "sf1", "name": "Northern Solar Farm", "capacity": 250, "output": 215, "efficiency": 86, "panels": 12500 },
+    { "id": "sf2", "name": "Eastern Rooftop Grid", "capacity": 180, "output": 162, "efficiency": 90, "panels": 9000 },
+    { "id": "sf3", "name": "Municipal Buildings", "capacity": 120, "output": 98, "efficiency": 82, "panels": 6000 }
+  ],
+  "hourlyLoad": [
+    { "hour": "00:00", "load": 2800, "solar": 0 },
+    { "hour": "03:00", "load": 2200, "solar": 0 },
+    { "hour": "06:00", "load": 3100, "solar": 120 },
+    { "hour": "09:00", "load": 4400, "solar": 480 },
+    { "hour": "12:00", "load": 4800, "solar": 680 },
+    { "hour": "15:00", "load": 4600, "solar": 590 },
+    { "hour": "18:00", "load": 5100, "solar": 180 },
+    { "hour": "21:00", "load": 4200, "solar": 0 }
+  ]
+}

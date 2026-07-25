@@ -1,0 +1,52 @@
+{
+  "current": {
+    "aqi": 142,
+    "aqiCategory": "Unhealthy for Sensitive Groups",
+    "temperature": 31.4,
+    "humidity": 68,
+    "rainfall": 2.4,
+    "windSpeed": 14,
+    "windDirection": "SW",
+    "co2": 428,
+    "no2": 52,
+    "pm25": 45,
+    "pm10": 88,
+    "noisePollution": 72,
+    "uvIndex": 7,
+    "visibility": 8.2,
+    "weatherCondition": "Partly Cloudy",
+    "feelsLike": 35.8,
+    "dewPoint": 23.4
+  },
+  "forecast": [
+    { "day": "Today", "high": 33, "low": 26, "condition": "Partly Cloudy", "rain": 20, "aqi": 142 },
+    { "day": "Tomorrow", "high": 31, "low": 25, "condition": "Rainy", "rain": 80, "aqi": 95 },
+    { "day": "Wednesday", "high": 28, "low": 24, "condition": "Heavy Rain", "rain": 95, "aqi": 72 },
+    { "day": "Thursday", "high": 29, "low": 24, "condition": "Cloudy", "rain": 40, "aqi": 88 },
+    { "day": "Friday", "high": 32, "low": 25, "condition": "Sunny", "rain": 10, "aqi": 110 }
+  ],
+  "monitoringStations": [
+    { "id": "ms1", "name": "Downtown Station", "aqi": 158, "status": "unhealthy", "pm25": 52, "no2": 68 },
+    { "id": "ms2", "name": "Airport Area", "aqi": 124, "status": "moderate", "pm25": 38, "no2": 45 },
+    { "id": "ms3", "name": "Industrial Zone", "aqi": 186, "status": "unhealthy", "pm25": 68, "no2": 92 },
+    { "id": "ms4", "name": "Residential West", "aqi": 98, "status": "moderate", "pm25": 28, "no2": 32 },
+    { "id": "ms5", "name": "Coastal Area", "aqi": 72, "status": "good", "pm25": 18, "no2": 22 }
+  ],
+  "weekly": [
+    { "day": "Mon", "aqi": 125, "temp": 30, "humidity": 65 },
+    { "day": "Tue", "aqi": 138, "temp": 32, "humidity": 62 },
+    { "day": "Wed", "aqi": 156, "temp": 33, "humidity": 58 },
+    { "day": "Thu", "aqi": 142, "temp": 31, "humidity": 68 },
+    { "day": "Fri", "aqi": 118, "temp": 29, "humidity": 72 },
+    { "day": "Sat", "aqi": 108, "temp": 28, "humidity": 78 },
+    { "day": "Sun", "aqi": 132, "temp": 30, "humidity": 70 }
+  ],
+  "pollutants": [
+    { "name": "PM2.5", "value": 45, "unit": "μg/m³", "limit": 60, "status": "moderate" },
+    { "name": "PM10", "value": 88, "unit": "μg/m³", "limit": 100, "status": "moderate" },
+    { "name": "NO₂", "value": 52, "unit": "μg/m³", "limit": 80, "status": "good" },
+    { "name": "SO₂", "value": 18, "unit": "μg/m³", "limit": 80, "status": "good" },
+    { "name": "CO", "value": 1.2, "unit": "mg/m³", "limit": 4, "status": "good" },
+    { "name": "O₃", "value": 68, "unit": "μg/m³", "limit": 100, "status": "good" }
+  ]
+}

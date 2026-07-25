@@ -1,0 +1,8 @@
+[
+  { "id": "rp1", "title": "Daily Operations Report - Nov 23", "type": "daily", "generatedAt": "2024-11-23T06:00:00", "period": "23 Nov 2024", "sections": ["Traffic", "Utilities", "Emergency", "Environment"], "size": "2.4 MB", "pages": 18 },
+  { "id": "rp2", "title": "Weekly City Performance Report - W47", "type": "weekly", "generatedAt": "2024-11-18T08:00:00", "period": "18–24 Nov 2024", "sections": ["KPIs", "Infrastructure", "Services", "Finance"], "size": "8.2 MB", "pages": 64 },
+  { "id": "rp3", "title": "Monthly Smart City Index - October", "type": "monthly", "generatedAt": "2024-11-01T09:00:00", "period": "October 2024", "sections": ["All Departments", "Analytics", "Citizen Feedback"], "size": "24.8 MB", "pages": 186 },
+  { "id": "rp4", "title": "Annual City Development Report 2023-24", "type": "annual", "generatedAt": "2024-04-01T10:00:00", "period": "FY 2023-24", "sections": ["All Departments", "Budget", "Projects", "Future Plans"], "size": "84.2 MB", "pages": 642 },
+  { "id": "rp5", "title": "Daily Operations Report - Nov 22", "type": "daily", "generatedAt": "2024-11-22T06:00:00", "period": "22 Nov 2024", "sections": ["Traffic", "Utilities", "Emergency", "Environment"], "size": "2.1 MB", "pages": 16 },
+  { "id": "rp6", "title": "Weekly City Performance Report - W46", "type": "weekly", "generatedAt": "2024-11-11T08:00:00", "period": "11–17 Nov 2024", "sections": ["KPIs", "Infrastructure", "Services", "Finance"], "size": "7.8 MB", "pages": 58 }
+]

@@ -1,0 +1,48 @@
+{
+  "overview": {
+    "reservoirLevel": 68,
+    "totalCapacity": 4500000000,
+    "currentVolume": 3060000000,
+    "dailyConsumption": 1250000000,
+    "dailySupply": 1180000000,
+    "quality": 94,
+    "ph": 7.2,
+    "turbidity": 1.8,
+    "chlorine": 0.5,
+    "leakRate": 8,
+    "pressure": 72,
+    "coverage": 96
+  },
+  "reservoirs": [
+    { "id": "res1", "name": "Upper Vaitarna", "level": 72, "capacity": 1500, "status": "normal", "lastInspected": "2024-11-20" },
+    { "id": "res2", "name": "Modak Sagar", "level": 58, "capacity": 1200, "status": "low", "lastInspected": "2024-11-18" },
+    { "id": "res3", "name": "Tulsi Lake", "level": 85, "capacity": 800, "status": "normal", "lastInspected": "2024-11-22" },
+    { "id": "res4", "name": "Vihar Lake", "level": 45, "capacity": 1000, "status": "warning", "lastInspected": "2024-11-15" }
+  ],
+  "leaks": [
+    { "id": "l1", "location": "Andheri Zone 3", "severity": "major", "flowLoss": 45, "status": "active", "reportedAt": "2024-11-23 08:30" },
+    { "id": "l2", "location": "Bandra Pipeline A", "severity": "minor", "flowLoss": 12, "status": "repair", "reportedAt": "2024-11-22 14:15" },
+    { "id": "l3", "location": "Worli Distribution Main", "severity": "moderate", "flowLoss": 28, "status": "active", "reportedAt": "2024-11-23 06:45" }
+  ],
+  "pumping_stations": [
+    { "id": "ps1", "name": "Dharavi Pumping Station", "status": "active", "capacity": 450, "output": 410, "efficiency": 91 },
+    { "id": "ps2", "name": "Ghatkopar Station", "status": "active", "capacity": 380, "output": 350, "efficiency": 92 },
+    { "id": "ps3", "name": "Malad Station", "status": "maintenance", "capacity": 320, "output": 0, "efficiency": 0 },
+    { "id": "ps4", "name": "Thane Station", "status": "active", "capacity": 500, "output": 480, "efficiency": 96 }
+  ],
+  "dailyConsumption": [
+    { "day": "Mon", "consumption": 1280, "supply": 1250 },
+    { "day": "Tue", "consumption": 1320, "supply": 1280 },
+    { "day": "Wed", "consumption": 1180, "supply": 1200 },
+    { "day": "Thu", "consumption": 1350, "supply": 1300 },
+    { "day": "Fri", "consumption": 1290, "supply": 1260 },
+    { "day": "Sat", "consumption": 1420, "supply": 1380 },
+    { "day": "Sun", "consumption": 1250, "supply": 1220 }
+  ],
+  "rainwaterHarvesting": {
+    "totalSystems": 2840,
+    "activeSystems": 2420,
+    "dailyCollection": 18500000,
+    "annualSaving": 12
+  }
+}

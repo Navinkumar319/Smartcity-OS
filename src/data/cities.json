@@ -1,0 +1,58 @@
+[
+  {
+    "id": "city-1",
+    "name": "Neo Mumbai",
+    "country": "India",
+    "state": "Maharashtra",
+    "population": 12850000,
+    "area": 603,
+    "timezone": "IST (UTC+5:30)",
+    "coordinates": { "lat": 19.0760, "lng": 72.8777 },
+    "mayor": "Dr. Priya Sharma",
+    "established": 1995,
+    "budget": 45000000000,
+    "departments": 24
+  },
+  {
+    "id": "city-2",
+    "name": "Silicon Bangalore",
+    "country": "India",
+    "state": "Karnataka",
+    "population": 8443675,
+    "area": 741,
+    "timezone": "IST (UTC+5:30)",
+    "coordinates": { "lat": 12.9716, "lng": 77.5946 },
+    "mayor": "Mr. Rajesh Kumar",
+    "established": 2001,
+    "budget": 32000000000,
+    "departments": 20
+  },
+  {
+    "id": "city-3",
+    "name": "Smart Delhi",
+    "country": "India",
+    "state": "Delhi",
+    "population": 19814000,
+    "area": 1484,
+    "timezone": "IST (UTC+5:30)",
+    "coordinates": { "lat": 28.6139, "lng": 77.2090 },
+    "mayor": "Ms. Anita Verma",
+    "established": 1990,
+    "budget": 62000000000,
+    "departments": 30
+  },
+  {
+    "id": "city-4",
+    "name": "Future Chennai",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "population": 7088000,
+    "area": 426,
+    "timezone": "IST (UTC+5:30)",
+    "coordinates": { "lat": 13.0827, "lng": 80.2707 },
+    "mayor": "Dr. Suresh Rajan",
+    "established": 1998,
+    "budget": 28000000000,
+    "departments": 18
+  }
+]
